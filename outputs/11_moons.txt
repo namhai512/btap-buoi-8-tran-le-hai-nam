@@ -1,0 +1,7 @@
+Logistic       train=0.854  test=0.908
+k-NN (k=5)     train=0.929  test=0.950
+Cay (depth=4)  train=0.904  test=0.908
+MLP (16,16)    train=0.925  test=0.942
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

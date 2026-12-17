@@ -1,0 +1,7 @@
+h = [0.646 0.668]  p = 0.542  L = 0.21
+dL/dW2 = [-0.147 -0.152]
+dL/dW1 =
+ [[-0.036  0.025]
+ [-0.     0.   ]]
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

@@ -1,0 +1,6 @@
+v v > v
+v v X v
+v v v v
+> > > G
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

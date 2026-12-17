@@ -1,0 +1,17 @@
+Accuracy: 0.933
+|--- rong_canh <= 0.70
+|   |--- class: 0
+|--- rong_canh >  0.70
+|   |--- rong_canh <= 1.55
+|   |   |--- dai_canh <= 4.95
+|   |   |   |--- class: 1
+|   |   |--- dai_canh >  4.95
+|   |   |   |--- class: 2
+|   |--- rong_canh >  1.55
+|   |   |--- dai_canh <= 4.85
+|   |   |   |--- class: 1
+|   |   |--- dai_canh >  4.85
+|   |   |   |--- class: 2
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

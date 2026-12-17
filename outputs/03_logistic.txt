@@ -1,0 +1,9 @@
+Accuracy: 0.867
+1 gio hoc -> P(dau) = 0.004
+2 gio hoc -> P(dau) = 0.023
+3 gio hoc -> P(dau) = 0.131
+4 gio hoc -> P(dau) = 0.492
+6 gio hoc -> P(dau) = 0.976
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

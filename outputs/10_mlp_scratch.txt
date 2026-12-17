@@ -1,0 +1,9 @@
+0 loss = 0.2749
+1000 loss = 0.0135
+2000 loss = 0.0023
+3000 loss = 0.0012
+4000 loss = 0.0008
+5000 loss = 0.0006
+Du doan: [0.02 0.98 0.98 0.03]
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

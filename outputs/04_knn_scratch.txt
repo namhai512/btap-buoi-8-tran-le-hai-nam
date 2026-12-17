@@ -1,0 +1,4 @@
+Accuracy (k=5): 0.978
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

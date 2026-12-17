@@ -1,0 +1,10 @@
+Kich thuoc anh: (8, 8) -> ban do dac trung: (6, 6)
+[[-34 -22 -22  31  56   9]
+ [-17 -35 -35  42  52   5]
+ [ -5 -42 -42  30  46  14]
+ [ -2 -17 -34 -18  26  35]
+ [ -8  -5 -11 -41  -7  46]
+ [-23 -21  -1 -26  -2  47]]
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

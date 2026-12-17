@@ -1,0 +1,7 @@
+epoch 0 MSE = 30.053
+epoch 500 MSE = 0.654
+epoch 1000 MSE = 0.652
+epoch 1500 MSE = 0.652
+w = 0.873  b = 0.915
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

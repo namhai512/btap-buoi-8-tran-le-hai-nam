@@ -1,0 +1,6 @@
+He so: [ 0.88 -0.27] Chan: 1.6
+RMSE: 0.71 | R2: 0.897
+Du doan diem: [6.6]
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k

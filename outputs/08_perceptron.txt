@@ -1,0 +1,5 @@
+AND: w=[0.2 0.1], b=-0.2, accuracy=1.00
+OR: w=[0.1 0.1], b=0.0, accuracy=1.00
+XOR: w=[-0.1  0. ], b=0.1, accuracy=0.50
+STDERR:
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
